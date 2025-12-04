@@ -1,0 +1,7 @@
+fastapi[standard]
+redis
+pyzmq
+dill
+pydantic
+requests
+pytest
