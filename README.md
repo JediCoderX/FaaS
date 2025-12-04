@@ -1,4 +1,4 @@
-# MPCSFaaS — Function-as-a-Service Platform
+# FaaS — Function-as-a-Service Platform
 
 A lightweight serverless execution engine built with **FastAPI**, **Redis**, **ZeroMQ**, and **Python multiprocessing**.  
 Users can register Python functions, execute them asynchronously, and retrieve results through a REST API.
